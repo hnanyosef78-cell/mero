@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mero-flax.vercel.app/sitemap.xml
